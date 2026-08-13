@@ -1,0 +1,5 @@
+Aug 12 09:55:01 cloudlab sshd[1024]: Accepted password for admin from 192.168.1.25 port 52341 ssh2
+Aug 12 09:56:14 cloudlab sshd[1051]: Failed password for root from 203.0.113.50 port 49122 ssh2
+Aug 12 09:56:30 cloudlab sshd[1052]: Failed password for root from 203.0.113.50 port 49123 ssh2
+Aug 12 09:56:45 cloudlab sshd[1053]: Failed password for root from 203.0.113.50 port 49124 ssh2
+Aug 12 09:57:01 cloudlab sshd[1054]: Failed password for admin from 203.0.113.50 port 49125 ssh2

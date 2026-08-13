@@ -1,0 +1,10 @@
+Linux Log Investigation
+Finding: 4 failed SSH login attempts from 203.0.113.50
+Accounts targeted: root (3 attempts), admin (1 attempt)
+Time range: 09:56:14 - 09:57:01
+Classification: Suspected SSH brute-force attack
+Recommended action: Block 203.0.113.50 at the firewall
+Outcome: No successful login observed from 203.0.113.50
+Remediation: Firewall blocking could not be applied in iSH due to kernel limitations; on a full Linux system, block source IP 203.0.113.50.
+Firewall command: iptables -A INPUT -s 203.0.113.50 -j DROP
+Prevention: Disable SSH root login, use SSH keys instead of passwords, and enable brute-force protection such as Fail2ban.
